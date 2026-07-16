@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nexora — Automate Your Workflow</title>
+  <meta name="description" content="Nexora is a SaaS platform that automates your team's busywork so you can focus on what matters." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- Each section is rendered into these mount points by its own component script -->
+  <div id="navbar-root"></div>
+  <main>
+    <div id="hero-root"></div>
+    <div id="logos-root"></div>
+    <div id="features-root"></div>
+    <div id="pricing-root"></div>
+    <div id="testimonials-root"></div>
+    <div id="cta-root"></div>
+  </main>
+  <div id="footer-root"></div>
+
+  <!-- Components (order matters: each defines a render function used in main.js) -->
+  <script src="js/components/navbar.js"></script>
+  <script src="js/components/hero.js"></script>
+  <script src="js/components/logos.js"></script>
+  <script src="js/components/features.js"></script>
+  <script src="js/components/pricing.js"></script>
+  <script src="js/components/testimonials.js"></script>
+  <script src="js/components/cta.js"></script>
+  <script src="js/components/footer.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
